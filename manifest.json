@@ -3,6 +3,48 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "sf01-dyson",
+   "judul": "SCI-FI EN 🇺🇸 — A Dyson Sphere would cost $462 SEPTILLION 🌞",
+   "kategori": "Sci-Fi EN (luar negeri)",
+   "deskripsi": "A Dyson Sphere would cost $462 SEPTILLION 🌞🧾\nThat's 4 trillion years of the whole world's economy… and then the twist: it pays for itself in 17 months.\n\nWould you sign this invoice? YES or NO 👇\n📲 Send this to the friend who loves space.\n\nMath: Mercury's mass (NASA) × $1,400/kg launch price. Sun's output 3.8×10²⁶ W at $0.10/kWh. Original 3D made in code. AI narration.\n#dysonsphere #space #science #scifi #futuretech",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/sf01-dyson.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/sf01-dyson.jpg",
+   "detik": 47,
+   "mb": 43.8,
+   "sha1": "d03cef4b7307d98b8c72ff4fa455fce92fa4c7ce",
+   "versi": 1,
+   "catatan": "UJI LUAR NEGERI · bahasa Inggris · unggah dari HP sebagai REELS tepat Minggu 29-11 07.30 WIB (= Sabtu 7.30 malam New York / 4.30 sore Los Angeles). Label AI, sampul app, BUKAN serial Kisah Kebaikan. Caption Inggris apa adanya. Kalau ada pilihan 'Terjemahkan suara Anda dengan Meta AI' → AKTIFKAN. Sesudah tayang kabari Claude → komentar Inggris + ukur negara penonton.",
+   "ditambah": "2026-11-29"
+  },
+  {
+   "id": "sf02-elevator",
+   "judul": "SCI-FI EN 🇺🇸 — An elevator to space: $10 BILLION 🚀",
+   "kategori": "Sci-Fi EN (luar negeri)",
+   "deskripsi": "An elevator to space: about $10 BILLION 🚀🧾\nJapan's Obayashi wants one by 2050. So why don't we have one? Steel snaps under its own weight after 25 km… and the cable must be 96,000 km.\n\nWould you ride it? YES or NO 👇\n📲 Send this to someone afraid of elevators.\n\nEstimate: B. Edwards (2005). Original 3D made in code. AI narration.\n#spaceelevator #space #science #scifi #futuretech",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/sf02-elevator.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/sf02-elevator.jpg",
+   "detik": 39,
+   "mb": 9.5,
+   "sha1": "844204a5109e8349d8777b1c4cd909cb39c18b38",
+   "versi": 1,
+   "catatan": "UJI LUAR NEGERI · bahasa Inggris · unggah dari HP sebagai REELS tepat Senin 30-11 07.30 WIB (= Minggu 7.30 malam New York). Label AI, sampul app, BUKAN serial Kisah Kebaikan. Caption Inggris apa adanya. Kalau ada pilihan 'Terjemahkan suara Anda dengan Meta AI' → AKTIFKAN. Sesudah tayang kabari Claude → komentar Inggris + ukur negara penonton.",
+   "ditambah": "2026-11-29"
+  },
+  {
+   "id": "sf03-proxima",
+   "judul": "SCI-FI EN 🇺🇸 — The nearest star is 75,000 years away… or 20 ✨",
+   "kategori": "Sci-Fi EN (luar negeri)",
+   "deskripsi": "The nearest star is 75,000 years away… or 20 ✨🚀\nAt Voyager 1's speed: 75,000 years. Breakthrough Starshot could do it in 20, if your spaceship weighs one gram.\n\nWould you fund it? YES or NO 👇\n📲 Send this to the friend who wants to leave Earth.\n\nDistance: Proxima Centauri 4.24 light-years. Original 3D made in code. AI narration.\n#proximacentauri #space #science #scifi #interstellar",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/sf03-proxima.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/sf03-proxima.jpg",
+   "detik": 38,
+   "mb": 9.4,
+   "sha1": "9112da5f969aa5860ad691a4639e65c7eabbff93",
+   "versi": 1,
+   "catatan": "UJI LUAR NEGERI · bahasa Inggris · unggah dari HP sebagai REELS tepat Selasa 1-12 07.30 WIB (= Senin 7.30 malam New York). Label AI, sampul app, BUKAN serial Kisah Kebaikan. Caption Inggris apa adanya. Kalau ada pilihan 'Terjemahkan suara Anda dengan Meta AI' → AKTIFKAN. Sesudah tayang kabari Claude → komentar Inggris + ukur negara penonton.",
+   "ditambah": "2026-11-29"
+  },
+  {
    "id": "sk01-kelingking",
    "judul": "KARTUN SAKIT — Kelingking vs kaki meja (main HP sambil jalan) 🦶💥",
    "kategori": "Kartun Sakit",
@@ -1979,5 +2021,5 @@
    "ditambah": "2026-11-27"
   }
  ],
- "diperbarui": "2026-11-27T15:46:27+07:00"
+ "diperbarui": "2026-11-29T05:18:22+07:00"
 }
