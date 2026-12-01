@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "m01-becak",
+   "judul": "KAMPUNG KENANGA EP1 — Becak kosong lewat tiap jam 23.00 🌙🛺",
+   "kategori": "Misteri Haru (Kampung Kenanga)",
+   "deskripsi": "Tiap jam sebelas malam, becak kosong itu lewat. Tendanya selalu tertutup rapat, padahal tidak hujan. 🌙🛺\n\nDulu kamu ditimang siapa sampai tertidur? Jawab satu kata: IBU, NENEK, atau KAKEK 👇\n📲 Kirim ke temanmu yang kerja jauh dari anaknya.\n\nCerita fiksi. Animasi dibuat dengan bantuan AI.\n#KampungKenanga #ceritapendek #kisahharu #misteri #serbaseru",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/m01-becak.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/m01-becak.jpg",
+   "detik": 162,
+   "mb": 60.4,
+   "sha1": "03243f78fbeed8a1ce73b3a90e61a7e8c45cd8f6",
+   "versi": 1,
+   "catatan": "DIJADWALKAN Claude dari komputer: Rabu 2-12-2026 05.30 WIB di Serba Seru (label AI). Jangan diunggah ulang dari HP. Sesudah tayang: Claude ketik komentar sematan 1× + bagikan 4 grup; pemilik sematkan dari HP.",
+   "ditambah": "2026-12-01"
+  },
+  {
    "id": "sf01-dyson",
    "judul": "SCI-FI EN 🇺🇸 — A Dyson Sphere would cost $462 SEPTILLION 🌞",
    "kategori": "Sci-Fi EN (luar negeri)",
@@ -2021,5 +2035,5 @@
    "ditambah": "2026-11-27"
   }
  ],
- "diperbarui": "2026-11-29T05:18:22+07:00"
+ "diperbarui": "2026-12-01T20:57:04+07:00"
 }
