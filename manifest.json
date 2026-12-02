@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "m02-beo",
+   "judul": "KAMPUNG KENANGA EP2 — Beo ini memanggil Pak Harun makan, pakai suara perempuan 🦜",
+   "kategori": "Misteri Haru (Kampung Kenanga)",
+   "deskripsi": "Beo ini memanggil Pak Harun makan, pakai suara perempuan. Padahal di rumahnya tak ada perempuan… 🦜🍚\n\nDi rumahmu, siapa yang selalu bilang \"sebentar lagi\"? Jawab satu kata: SUAMI, ANAK, atau BAPAK 👇\n📲 Kirim cerita ini ke dia, biar besok ia datang begitu dipanggil.\n\nCerita fiksi. Animasi dibuat dengan bantuan AI.\n#KampungKenanga #ceritapendek #kisahharu #misteri #serbaseru",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/m02-beo.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/m02-beo.jpg",
+   "detik": 168,
+   "mb": 656.5,
+   "sha1": "94c0495ff391d43974f18a98a7ea626893fd1aff",
+   "versi": 1,
+   "catatan": "Rencana tayang Sabtu 5-12-2026 12.00 WIB di Serba Seru (label AI), menunggu OK pemilik. Sesudah tayang: Claude ketik komentar sematan 1× + bagikan 4 grup; pemilik sematkan dari HP.",
+   "ditambah": "2026-12-02"
+  },
+  {
    "id": "m01-becak",
    "judul": "KAMPUNG KENANGA EP1 — Becak kosong lewat tiap jam 23.00 🌙🛺",
    "kategori": "Misteri Haru (Kampung Kenanga)",
@@ -2035,5 +2049,5 @@
    "ditambah": "2026-11-27"
   }
  ],
- "diperbarui": "2026-12-01T20:57:04+07:00"
+ "diperbarui": "2026-12-02T13:38:43+07:00"
 }
