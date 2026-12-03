@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "au02-federici",
+   "judul": "🇦🇺 Melbourne's Princess Theatre saves a seat for a ghost 👻 (Federici, 1888)",
+   "kategori": "Grup FB Australia (EN)",
+   "deskripsi": "📍 Princess Theatre, Spring Street, Melbourne — 3 March 1888\n\nOn opening night of Faust, baritone Frederick Baker (\"Federici\") played Mephistopheles. In the final scene he sank through the stage trapdoor, clutched the boards and fell. He died about 40 minutes later — the audience had no idea anything was wrong.\n\nEver since, people have reported a tall man in evening dress in the dress circle… and on opening nights a seat is said to be left empty for him. 👻\n\nWould you sit in his seat? YES or NO 👇\n\nPhoto credits: Princess Theatre 2019 – Dietmar Rabich (CC BY-SA 4.0); at dusk – Rexness (CC BY-SA 2.0); 2013 – Donaldytong (CC BY-SA 3.0); Princess Theatre c.1894 – H. P. Bennett, State Library Victoria (public domain); \"The late Mr F. Baker (Federici)\" – The Australasian Sketcher, 22 March 1888 (public domain); Victorian stage \"star trap\", Drury Lane – Andreas Praefcke (public domain). Source: State Library Victoria, \"Federici's ghost\". No AI content.",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/au02-federici.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/au02-federici.jpg",
+   "detik": 29,
+   "mb": 19.3,
+   "sha1": "91573c54398e8e8a2903a85bccb13dae11d3812f",
+   "versi": 1,
+   "catatan": "UNTUK GRUP FB AUSTRALIA asli (sejarah Melbourne/Victoria). Claude yang memposting ke grup terverifikasi; salin caption utuh bila posting manual (kredit foto wajib). Jangan diunggah ke Reels Serba Seru.",
+   "ditambah": "2026-12-03"
+  },
+  {
    "id": "qvm01-queen-vic",
    "judul": "🇦🇺 Queen Vic Market is built on a cemetery — ~9,000 bodies under the car park 😳",
    "kategori": "Grup FB Australia (EN)",
@@ -2133,5 +2147,5 @@
    "ditambah": "2026-12-03"
   }
  ],
- "diperbarui": "2026-12-03T19:04:51+07:00"
+ "diperbarui": "2026-12-03T19:56:24+07:00"
 }
