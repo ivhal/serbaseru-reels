@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "uk01-london-bridge",
+   "judul": "GRUP LN · London Bridge dijual ke Amerika 1968, kini di gurun Arizona 🌉",
+   "kategori": "Grup FB (EN)",
+   "deskripsi": "📍 London Bridge (John Rennie, 1831) — London → Lake Havasu City, Arizona\n\nRennie's granite London Bridge opened over the Thames on 1 August 1831. By the 1960s it was no longer strong enough for modern traffic, so in April 1968 the City of London sold it to American developer Robert P. McCulloch for about $2.46 million. The famous rumour that he thought he was buying Tower Bridge? He always denied it.\nEach facing stone was numbered, shipped through the Panama Canal to California and trucked to Arizona, where it was rebuilt over a newly dug channel. It reopened on 10 October 1971 with the Lord Mayor of London in attendance, and it still stands today, more than 5,000 miles from home.\n\nShould London have sold it? YES or NO 👇\n\nPhotos (Wikimedia Commons):\n1. London Bridge, London, c. 1890–1900 — Photochrom Print Collection, Library of Congress, public domain\n2. Tower Bridge, London, c. 1890–1900 — Photochrom Print Collection, Library of Congress, public domain\n3. London Bridge, Lake Havasu City — Jon Sullivan, public domain\n4. London Bridge, Lake Havasu City (aerial), 2011 — S. Winkvist, CC0\n5. London Bridge dedication plaque, Lake Havasu City — Marine 69-71, CC BY-SA 4.0\n6. London Bridge, Lake Havasu City — ksblack99, public domain\nSource: Wikipedia \"London Bridge (Lake Havasu City)\".\nOriginal music. No AI content.",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/uk01-london-bridge.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/uk01-london-bridge.jpg",
+   "detik": 31,
+   "mb": 18.1,
+   "sha1": "94e9bd4221773b3c53603505a894550bb74a714f",
+   "versi": 1,
+   "catatan": "UNTUK GRUP: Britain's Past in Photos & History (facebook.com/groups/592060026020601, 107 rb, publik, Inggris). Diposting Claude native. Baca ulang aturan grup dulu (pra-2000; video memuat foto Arizona modern). BUKAN untuk profil Serba Seru.",
+   "ditambah": "2026-12-04"
+  },
+  {
    "id": "shp01-hordern",
    "judul": "GRUP LN · Anthony Hordern's — toko terbesar dunia di Sydney yang kini hilang 🏬",
    "kategori": "Grup FB Australia (EN)",
@@ -2231,5 +2245,5 @@
    "ditambah": "2026-12-03"
   }
  ],
- "diperbarui": "2026-12-04T20:12:59+07:00"
+ "diperbarui": "2026-12-04T20:21:17+07:00"
 }
