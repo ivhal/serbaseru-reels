@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "au03-coffee-palace",
+   "judul": "🇦🇺 Melbourne knocked down its grandest hotel — the Federal Coffee Palace (1888–1973)",
+   "kategori": "Grup FB Australia (EN)",
+   "deskripsi": "📍 Federal Coffee Palace, corner of Collins & King Streets, Melbourne — 1888 → demolished 1972–73\n\nMelbourne once had this — a grand 1888 hotel that banned alcohol (a \"temperance\" coffee palace), and briefly Australia's tallest building.\nSold in 1971 for $3.7 million, it was demolished from March 1972. Three of its statues survived and are now at McClelland Sculpture Park.\nThe 1970s office block that replaced it? Demolition of that one began in 2019.\n\nShould Melbourne have saved it? YES or NO 👇\n\nPhoto credits (Wikimedia Commons): 1908 postcard – public domain; 1886 competition design (F. A. Sleap) – public domain; J. W. Lindt photograph, 1890s (NGV) – public domain; Federal Coffee Palace 1972 ×2 – John T Collins, State Library Victoria (CC BY-SA 4.0); statues – Rohanstorey (CC BY-SA 4.0); Collins Street 2025 – ウィ貴公子 (CC BY-SA 4.0). Music: original, CC0 samples (VSCO 2 CE, VCSL). No AI content.",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/au03-coffee-palace.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/au03-coffee-palace.jpg",
+   "detik": 31,
+   "mb": 23.0,
+   "sha1": "872ffb78ed17d40df5dcc69a2fb3d1c83cadddd5",
+   "versi": 1,
+   "catatan": "UNTUK GRUP FB LUAR NEGERI asli (sejarah Melbourne/Victoria/Australia). Claude yang memposting ke grup terverifikasi; salin caption utuh bila posting manual (kredit foto wajib). Jangan diunggah ke profil/Reels Serba Seru.",
+   "ditambah": "2026-12-04"
+  },
+  {
    "id": "au02-federici",
    "judul": "🇦🇺 Melbourne's Princess Theatre saves a seat for a ghost 👻 (Federici, 1888)",
    "kategori": "Grup FB Australia (EN)",
@@ -2147,5 +2161,5 @@
    "ditambah": "2026-12-03"
   }
  ],
- "diperbarui": "2026-12-03T19:56:24+07:00"
+ "diperbarui": "2026-12-04T07:49:21+07:00"
 }
