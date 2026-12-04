@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "av01-kucing-vacuum",
+   "judul": "VIDEO AI #1 — Kucing cool ditinggal robot vacuum, melayang di udara 😎🐱",
+   "kategori": "Video AI (uji LN)",
+   "deskripsi": "He didn't even flinch 😎🐱\nWhen your ride leaves without you… just stay cool.\n\nWould YOUR cat stay this calm? YES or NO 👇\nTag the friend who always gets left behind 😂\n\nAI-generated video 🎬\n#cat #funnycats #catlovers #robotvacuum #catvideos",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/av01-kucing-vacuum.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/av01-kucing-vacuum.jpg",
+   "detik": 8,
+   "mb": 4.4,
+   "sha1": "f1eb6bd09a192d3930d6e51c92a8172108c5cca0",
+   "versi": 1,
+   "catatan": "BARU 4-12 · video AI (Google Flow) tanpa kata untuk uji penonton luar negeri. UNGGAH DARI HP MINGGU 6-12 pukul 07.30 WIB ke FB Reels Serba Seru, WAJIB label AI, bukan serial. Ukur 48 jam: % penonton luar ID/MY, tonton 3 dtk, pendapatan.",
+   "ditambah": "2026-12-04"
+  },
+  {
    "id": "sk02-singa-ular",
    "judul": "KARTUN SIAL #1 — Kirain aman di pohon… ular & singa sudah pakai serbet 🦁🌳🐍",
    "kategori": "Kartun Sakit",
@@ -2175,5 +2189,5 @@
    "ditambah": "2026-12-03"
   }
  ],
- "diperbarui": "2026-12-04T15:26:16+07:00"
+ "diperbarui": "2026-12-04T18:29:11+07:00"
 }
