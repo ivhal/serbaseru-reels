@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "sk04-pizza",
+   "judul": "WORST LUCK EVER #3 — The Last Slice 🍕🍍 (kartun tanpa kata, 44 dtk)",
+   "kategori": "Kartun Sakit",
+   "deskripsi": "He fought SO hard for the last slice… 🍕😭 wait for the end 🍍\n\nPineapple on pizza: YES or NO? 👇\nTag the friend who always steals the last slice 😂\n\n#funny #cartoon #animation #pizza #pineappleonpizza #worstluck #serbaseru",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/sk04-pizza.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/sk04-pizza.jpg",
+   "detik": 44,
+   "mb": 13.2,
+   "sha1": "93d61413bbc872e6f8a35df720377747bf00c079",
+   "versi": 1,
+   "catatan": "BARU 4-12 · VISUAL DIROMBAK (Pak duduk utuh, latar dapur). Target luar negeri (debat PINEAPPLE ON PIZZA). PROFIL: unggah dari HP oleh pemilik pukul 07.30 WIB — usul Senin 7-12 (slot kosong), label AI, bukan serial. Sesudah tayang kabari Claude → komentar sematan.",
+   "ditambah": "2026-12-04"
+  },
+  {
    "id": "sk03-pagi-sial",
    "judul": "KARTUN SIAL #2 — Pagi paling sial… ternyata hari MINGGU 😭⏰ (45 dtk)",
    "kategori": "Kartun Sakit",
@@ -2259,5 +2273,5 @@
    "ditambah": "2026-12-03"
   }
  ],
- "diperbarui": "2026-12-04T20:38:19+07:00"
+ "diperbarui": "2026-12-04T21:12:52+07:00"
 }
