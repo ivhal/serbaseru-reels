@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "syd01-rum-hospital",
+   "judul": "GRUP LN · Rum Hospital Sydney — rumah sakit dibayar dengan RUM 🥃",
+   "kategori": "Grup FB Australia (EN)",
+   "deskripsi": "📍 The \"Rum Hospital\", Macquarie Street, Sydney (1811–1816)\n\nWhen London refused to fund a new hospital, Governor Lachlan Macquarie struck a deal: the builders (Blaxcell, Riley and later Wentworth) got convict labour, supplies and a monopoly on importing rum — 45,000 gallons, later increased to 60,000. In 1815 architect Francis Greenway warned it \"must soon fall into ruin\", and by 1820 part of the south wing had collapsed.\nYet two wings survive: the north wing became NSW Parliament House (Legislative Council from 1829), and the south wing became the Sydney branch of the Royal Mint (1854–1926). The centre block was demolished in 1879; today's Sydney Hospital was completed on the site in 1894.\n\nWould you trade rum for a hospital? YES or NO 👇\n\nPhotos (Wikimedia Commons):\n1. Macquarie Street, 1842 — John Rae, State Library of NSW, public domain\n2. Portrait of Lachlan Macquarie (1874 copy) — Arthur Levett Jackson, public domain\n3. Elevation of the General Hospital, Sydney, 1811 — Colonial Office, public domain\n4. Sydney Mint (former south wing), 1870 — attributed to Charles Pickering, State Library of NSW, public domain\n5. Sydney Mint, May 2021 — Chris Olszewski, CC BY-SA 4.0\n6. Sydney Hospital, c. 1900 — unknown, public domain\n7. Macquarie Street (Sydney Mint verandah), 2023 — wuppertaler, CC BY 4.0\nSource: Wikipedia \"Sydney Hospital\".\nOriginal music. No AI content.",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/syd01-rum-hospital.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/syd01-rum-hospital.jpg",
+   "detik": 31,
+   "mb": 12.8,
+   "sha1": "17409bf303e0eab0714bfce944111e62f7b7ee14",
+   "versi": 1,
+   "catatan": "UNTUK GRUP: Old Sydney Album (facebook.com/groups/312684935495543, 152 rb, publik) — diposting Claude native, caption memuat sumber tiap foto (aturan grup). BUKAN untuk profil Serba Seru.",
+   "ditambah": "2026-12-04"
+  },
+  {
    "id": "bne01-old-windmill",
    "judul": "GRUP LN · Old Windmill Brisbane 1828 — mesin hukuman narapidana → siaran TV pertama 📺",
    "kategori": "Grup FB Australia (EN)",
@@ -2203,5 +2217,5 @@
    "ditambah": "2026-12-03"
   }
  ],
- "diperbarui": "2026-12-04T19:52:47+07:00"
+ "diperbarui": "2026-12-04T20:03:58+07:00"
 }
