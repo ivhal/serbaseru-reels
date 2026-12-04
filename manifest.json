@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "bne01-old-windmill",
+   "judul": "GRUP LN · Old Windmill Brisbane 1828 — mesin hukuman narapidana → siaran TV pertama 📺",
+   "kategori": "Grup FB Australia (EN)",
+   "deskripsi": "📍 The Old Windmill, Wickham Terrace, Spring Hill — Brisbane (built 1828)\n\nQueensland's oldest surviving building was built by convicts of the Moreton Bay penal settlement to grind the colony's grain. When there was no wind, 16 convicts walked a treadmill to turn the millstones, from sunrise to sunset, and it was used as punishment without trial. In September 1829 a prisoner was killed when he became entangled in the mechanism.\nMilling stopped in 1845. The tower then became a signal station, got a time ball in 1861 to set Brisbane's clocks, and in 1934 hosted Queensland's first television broadcast by Thomas Elliott. Heritage-listed in 1992, still standing today.\n\nWould you have survived the treadmill? YES or NO 👇\n\nPhotos (Wikimedia Commons):\n1. Brisbane Old Windmill, c. 1889–1901 — G. F. Matthews, State Library of NSW, public domain\n2. Brisbane in 1858-9, seen from the Windmill — Tom Petrie's Reminiscences (1904), public domain\n3. Windmill, Brisbane, 1865 — J. Buxton, public domain\n4. Windmill and flagstaff, Wickham Terrace, c. 1893 — State Library of Queensland, public domain\n5. Windmill Tower, Wickham Terrace, c. 1930 — Queensland State Archives, public domain\n6. Thomas Elliott's experimental television broadcasting, 1920s — CC BY 4.0\n7. Windmill Tower, Wickham Terrace, May 1937 — Queensland State Archives, public domain\n8. The Old Windmill, Brisbane, 2026 — Chris Olszewski, CC BY-SA 4.0\nSource: Wikipedia \"The Old Windmill, Brisbane\"; Queensland Heritage Register 600173.\nOriginal music. No AI content.",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/bne01-old-windmill.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/bne01-old-windmill.jpg",
+   "detik": 31,
+   "mb": 16.7,
+   "sha1": "716fc07f5e5f124a5e290361e916b283b5a8091c",
+   "versi": 1,
+   "catatan": "UNTUK GRUP: Old Brisbane Album (facebook.com/groups/OldBrisbaneAlbum, 161 rb, publik) — diposting Claude native, caption sudah memuat sumber tiap foto (aturan grup). BUKAN untuk profil Serba Seru.",
+   "ditambah": "2026-12-04"
+  },
+  {
    "id": "av01-kucing-vacuum",
    "judul": "VIDEO AI #1 — Kucing cool ditinggal robot vacuum, melayang di udara 😎🐱",
    "kategori": "Video AI (uji LN)",
@@ -2189,5 +2203,5 @@
    "ditambah": "2026-12-03"
   }
  ],
- "diperbarui": "2026-12-04T19:41:01+07:00"
+ "diperbarui": "2026-12-04T19:52:47+07:00"
 }
