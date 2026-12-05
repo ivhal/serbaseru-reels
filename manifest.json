@@ -2271,7 +2271,21 @@
    "versi": 1,
    "catatan": "TAHAN: jangan unggah ke FB sebelum 4-12-2026 17.00 WIB (tayang YouTube dulu). BARU 3-12 · Kampung Kebaikan EP30 apa adanya. Sesudahnya unggah dari HP sebagai REELS, label AI, sampul app, langsung masukkan ke serial Kisah Kebaikan. 103 dtk, ±398 MB (Wi-Fi). Sesudah tayang kabari Claude → komentar sematan + bagikan grup.",
    "ditambah": "2026-12-03"
+  },
+  {
+   "id": "w01-bulan",
+   "judul": "WHAT IF #1 — If the Moon were 10× closer… 🌕 (3D, teks Inggris tanpa narasi, 35 dtk)",
+   "kategori": "What If",
+   "deskripsi": "If the Moon were 10× closer, it would rise in the west, block the Sun almost every day and pull the oceans hundreds of meters high. 🌕 #whatif #space #moon",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/w01-bulan.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/w01-bulan.jpg",
+   "detik": 35,
+   "mb": 20.3,
+   "sha1": "9fcfb9d1373a05f7994bf3181a202995c3c88bd1",
+   "versi": 1,
+   "catatan": "BARU 5-12 · PEMILIK OK PROFIL (\"ok profil saja jam 07.30\", \"selasa 07.30\"). UNGGAH DARI HP SELASA 8-12 pukul 07.30 WIB ke FB Reels Serba Seru. Target luar negeri. Dibuat Blender (BUKAN AI) → tanpa label AI, bukan serial. Sesudah tayang kabari Claude → komentar sematan (komentar_sematkan.txt).",
+   "ditambah": "2026-12-05"
   }
  ],
- "diperbarui": "2026-12-04T21:30:45+07:00"
+ "diperbarui": "2026-12-05T16:04:11+07:00"
 }
