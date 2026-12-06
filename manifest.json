@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "w02-matahari",
+   "judul": "WHAT IF #2 — If the Sun vanished… ☀️ (3D, NARASI Inggris, 28 dtk)",
+   "kategori": "What If",
+   "deskripsi": "If the Sun vanished, nobody on Earth would know for 8 minutes 20 seconds. Then the lights go out, the Moon goes dark too, and Earth flies off in a straight line. ☀️ #whatif #space #sun",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/w02-matahari.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/w02-matahari.jpg",
+   "detik": 28,
+   "mb": 24.9,
+   "sha1": "29d410262e3e161c96c5ccad982d45a71bdde204",
+   "versi": 1,
+   "catatan": "BARU 6-12 · UNGGAH DARI HP SENIN 7-12 pukul 07.30 WIB ke FB Reels Serba Seru (= Minggu malam AS). Bernarasi Inggris (izin pemilik 6-12). Dibuat Blender + suara ElevenLabs → tanpa label AI gambar, bukan serial. Sesudah tayang kabari Claude → komentar sematan (komentar_sematkan.txt).",
+   "ditambah": "2026-12-06"
+  },
+  {
    "id": "w01-bulan",
    "judul": "WHAT IF #1 — If the Moon were 10× closer… 🌕 (3D, teks Inggris tanpa narasi, 35 dtk)",
    "kategori": "What If",
@@ -2299,21 +2313,7 @@
    "versi": 1,
    "catatan": "TAHAN: jangan unggah ke FB sebelum 6-12-2026 11.30 WIB (tayang YouTube dulu). BARU 6-12 · Kampung Kebaikan EP31 apa adanya. Sesudahnya unggah dari HP sebagai REELS, label AI, sampul app, langsung masukkan ke serial Kisah Kebaikan. 104 dtk, ±377 MB (Wi-Fi). Sesudah tayang kabari Claude → komentar sematan + bagikan grup.",
    "ditambah": "2026-12-06"
-  },
-  {
-   "id": "w02-matahari",
-   "judul": "WHAT IF #2 — If the Sun vanished… ☀️ (3D, NARASI Inggris, 28 dtk)",
-   "kategori": "What If",
-   "deskripsi": "If the Sun vanished, nobody on Earth would know for 8 minutes 20 seconds. Then the lights go out, the Moon goes dark too, and Earth flies off in a straight line. ☀️ #whatif #space #sun",
-   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/w02-matahari.mp4",
-   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/w02-matahari.jpg",
-   "detik": 28,
-   "mb": 24.9,
-   "sha1": "29d410262e3e161c96c5ccad982d45a71bdde204",
-   "versi": 1,
-   "catatan": "BARU 6-12 · UNGGAH DARI HP SENIN 7-12 pukul 07.30 WIB ke FB Reels Serba Seru (= Minggu malam AS). Bernarasi Inggris (izin pemilik 6-12). Dibuat Blender + suara ElevenLabs → tanpa label AI gambar, bukan serial. Sesudah tayang kabari Claude → komentar sematan (komentar_sematkan.txt).",
-   "ditambah": "2026-12-06"
   }
  ],
- "diperbarui": "2026-12-06T16:08:02+07:00"
+ "diperbarui": "2026-12-06T16:22:39+07:00"
 }
