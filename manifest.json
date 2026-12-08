@@ -4,16 +4,16 @@
  "video": [
   {
    "id": "r04-puding-piringan",
-   "judul": "PUDDING vs RECORD PLAYER — 33→45→78 RPM 🍮 (simulasi 3D studio SERBA SERU, TANPA KATA, 8 dtk)",
+   "judul": "FLAN vs RECORD PLAYER — 33→45→78 RPM 🍮 (simulasi 3D studio SERBA SERU, TANPA KATA, 8 dtk)",
    "kategori": "Satisfying",
-   "deskripsi": "33 → 45 → 78 RPM: how fast can a caramel pudding spin before it flies off the record? 🍮 (3D simulation) At which speed did you think it would fly?",
+   "deskripsi": "33 → 45 → 78 RPM: a fresh caramel flan at every speed. Which one makes it fly off the record? 🍮 (3D simulation) At which speed did you think it would fly off?",
    "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r04-puding-piringan.mp4",
    "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r04-puding-piringan.jpg",
    "detik": 8,
-   "mb": 2.5,
-   "sha1": "7bd62015b560973727f0fd3bf0ad849af2bd17b7",
-   "versi": 1,
-   "catatan": "TAHAN — JANGAN DIUNGGAH DULU. Sedang diperbaiki ke 10/10 (kaca, puding, beda 33/45). Versi baru menyusul sebelum Kamis 10-12 07.30 WIB.",
+   "mb": 6.1,
+   "sha1": "76b4f476388681977d72bab69b4f7a5b20dcfa6d",
+   "versi": 2,
+   "catatan": "UNGGAH Kamis 10-12 pukul 07.30 ke profil Serba Seru. Versi BARU 10/10 (lulus gerbang sim 9-12): satu flan per kecepatan — 33 bertahan, 45 terlempar, 78 SPLAT di kaca. Komentar sematan ada di komentar_sematkan.txt.",
    "ditambah": "2026-12-08"
   },
   {
@@ -2399,5 +2399,5 @@
    "ditambah": "2026-12-09"
   }
  ],
- "diperbarui": "2026-12-09T00:04:21+07:00"
+ "diperbarui": "2026-12-09T02:03:53+07:00"
 }
