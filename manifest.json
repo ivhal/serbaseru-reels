@@ -4,16 +4,16 @@
  "video": [
   {
    "id": "r04-puding-piringan",
-   "judul": "FLAN vs RECORD PLAYER — 33→45→78 RPM 🍮 (simulasi 3D studio SERBA SERU, TANPA KATA, 8 dtk)",
+   "judul": "FLAN vs RECORD PLAYER — 33→45→78 RPM 🍮 (simulasi 3D studio SERBA SERU, TANPA KATA, 8 dtk) · versi 3",
    "kategori": "Satisfying",
-   "deskripsi": "33 → 45 → 78 RPM: a fresh caramel flan at every speed. Which one makes it fly off the record? 🍮 (3D simulation) At which speed did you think it would fly off?",
+   "deskripsi": "33 → 45 → 78 RPM: a fresh caramel flan at every speed. Which one makes it fly off the record? 🍮 (3D simulation) Which speed did you guess?",
    "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r04-puding-piringan.mp4",
    "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r04-puding-piringan.jpg",
    "detik": 8,
-   "mb": 6.1,
-   "sha1": "76b4f476388681977d72bab69b4f7a5b20dcfa6d",
-   "versi": 2,
-   "catatan": "TAHAN — JANGAN DIUNGGAH Kamis 10-12. Cerita dinilai ulang 9-12: belum 10/10 (33 RPM hanya berputar, flan kurang bergoyang, akhir lebih kecil dari pembuka). Sedang diperbaiki; jadwal baru dikabari Claude.",
+   "mb": 7.0,
+   "sha1": "ab3993f8a342e53ce1ad6b3550ecd58be3e910b1",
+   "versi": 3,
+   "catatan": "SIAP 10/10 (versi 3, 9-12): unggah Rabu 9-12 07.30 WIB ke profil Serba Seru, menggantikan R03 yang ditahan. Cerita baru: 33 menggantung selamat, 45 FLOP di marmer, 78 SPLAT kaca + ulangan lambat. Caption & komentar sematan sudah diperbarui.",
    "ditambah": "2026-12-08"
   },
   {
@@ -2399,5 +2399,5 @@
    "ditambah": "2026-12-09"
   }
  ],
- "diperbarui": "2026-12-09T03:37:17+07:00"
+ "diperbarui": "2026-12-09T05:47:28+07:00"
 }
