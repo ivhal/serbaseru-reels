@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r04-puding-piringan",
+   "judul": "PUDDING vs RECORD PLAYER — 33→45→78 RPM 🍮 (simulasi 3D studio SERBA SERU, TANPA KATA, 8 dtk)",
+   "kategori": "Satisfying",
+   "deskripsi": "33 → 45 → 78 RPM: how fast can a caramel pudding spin before it flies off the record? 🍮 (3D simulation) At which speed did you think it would fly?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r04-puding-piringan.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r04-puding-piringan.jpg",
+   "detik": 8,
+   "mb": 2.5,
+   "sha1": "7bd62015b560973727f0fd3bf0ad849af2bd17b7",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH (10/10). Unggah ke PROFIL Serba Seru Kamis 10-12 pukul 07.30 WIB, untuk penonton luar negeri — reel 3 dari 3 uji simulasi fisika. Caption: salin caption_fb.txt apa adanya. Sesudah tayang kabari Claude untuk komentar sematan (komentar_sematkan.txt).",
+   "ditambah": "2026-12-08"
+  },
+  {
    "id": "r03-cincin-tiang",
    "judul": "JELLY RING vs THICK PEG — 0%→100% SOFT 💍 (simulasi 3D studio SERBA SERU, TANPA KATA, 15 dtk)",
    "kategori": "Satisfying",
@@ -2371,5 +2385,5 @@
    "ditambah": "2026-12-07"
   }
  ],
- "diperbarui": "2026-12-08T17:13:24+07:00"
+ "diperbarui": "2026-12-08T19:41:48+07:00"
 }
