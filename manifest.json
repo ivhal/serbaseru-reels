@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r03-cincin-tiang",
+   "judul": "JELLY RING vs THICK PEG — 0%→100% SOFT 💍 (simulasi 3D studio SERBA SERU, TANPA KATA, 8 dtk) · versi 5",
+   "kategori": "Satisfying",
+   "deskripsi": "0% to 100% soft: can the jelly ring stretch over the thick peg? 💍 (3D simulation) Which softness did you guess?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r03-cincin-tiang.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r03-cincin-tiang.jpg",
+   "detik": 8,
+   "mb": 4.8,
+   "sha1": "3e94f524677c84014fdb57a5b10379f8e990d67e",
+   "versi": 4,
+   "catatan": "SIAP 10/10 (versi 5, 9-12): cerita baru 0% BOING memantul keluar, 25% STUCK di kubah, 50% SO CLOSE nyaris alas, 100% IT FITS + ulangan lambat. Unggah ke profil Serba Seru jam 07.30 WIB (usul: Kamis 10-12, sehari sesudah R04). Caption & komentar sematan sudah diperbarui.",
+   "ditambah": "2026-12-08"
+  },
+  {
    "id": "r04-puding-piringan",
    "judul": "FLAN vs RECORD PLAYER — 33→45→78 RPM 🍮 (simulasi 3D studio SERBA SERU, TANPA KATA, 8 dtk) · versi 3",
    "kategori": "Satisfying",
@@ -14,20 +28,6 @@
    "sha1": "ab3993f8a342e53ce1ad6b3550ecd58be3e910b1",
    "versi": 3,
    "catatan": "SIAP 10/10 (versi 3, 9-12): unggah Rabu 9-12 07.30 WIB ke profil Serba Seru, menggantikan R03 yang ditahan. Cerita baru: 33 menggantung selamat, 45 FLOP di marmer, 78 SPLAT kaca + ulangan lambat. Caption & komentar sematan sudah diperbarui.",
-   "ditambah": "2026-12-08"
-  },
-  {
-   "id": "r03-cincin-tiang",
-   "judul": "JELLY RING vs THICK PEG — 0%→100% SOFT 💍 (simulasi 3D studio SERBA SERU, TANPA KATA, 15 dtk)",
-   "kategori": "Satisfying",
-   "deskripsi": "0% to 100% soft: can the jelly ring stretch over the thick peg? 💍 (3D simulation) Which one did you think would make it?",
-   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r03-cincin-tiang.mp4",
-   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r03-cincin-tiang.jpg",
-   "detik": 15,
-   "mb": 3.3,
-   "sha1": "ed93b5462406346df831093ded81f7edfe0846d4",
-   "versi": 3,
-   "catatan": "TAHAN — JANGAN DIUNGGAH Rabu 9-12. Dinilai ulang di SEMUA aspek (cerita, hook, puncak, suara, kemasan) — belum 10/10 semua. Sedang diperbaiki; jadwal baru dikabari Claude.",
    "ditambah": "2026-12-08"
   },
   {
@@ -2399,5 +2399,5 @@
    "ditambah": "2026-12-09"
   }
  ],
- "diperbarui": "2026-12-09T05:47:28+07:00"
+ "diperbarui": "2026-12-09T08:29:43+07:00"
 }
