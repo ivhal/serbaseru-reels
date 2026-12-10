@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r06-snowman-press",
+   "judul": "JELLY SNOWMAN vs HYDRAULIC PRESS — 0%→100% SOFT ☃️ (simulasi 3D studio SERBA SERU, TANPA KATA, 9,6 dtk)",
+   "kategori": "Satisfying",
+   "deskripsi": "0% to 100% soft: what happens to a jelly snowman under a hydraulic press? ☃️ (3D simulation) Which softness did you think would survive the press?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r06-snowman-press.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r06-snowman-press.jpg",
+   "detik": 10,
+   "mb": 9.4,
+   "sha1": "71113b68fa10b1acf0cc095011ce011537051628",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (11-12): kamera tripod diam (lolos gerbang kamera baru), 0% UNCRUSHABLE → 25% BOING → 50% BOUNCED BACK → 100% SNOWMAN PANCAKE. Usul unggah Jumat 11-12 07.30 WIB dari HP, label Konten AI, tanpa komentar sematan.",
+   "ditambah": "2026-12-11"
+  },
+  {
    "id": "r05-santa-cerobong",
    "judul": "JELLY SANTA vs CHIMNEY — 0%→100% SOFT 🎅 (simulasi 3D studio SERBA SERU, TANPA KATA, 11 dtk)",
    "kategori": "Satisfying",
@@ -2441,5 +2455,5 @@
    "ditambah": "2026-12-10"
   }
  ],
- "diperbarui": "2026-12-10T02:45:34+07:00"
+ "diperbarui": "2026-12-11T02:33:12+07:00"
 }
