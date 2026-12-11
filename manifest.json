@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r08-jeli-tetris",
+   "judul": "JELLY TETRIS: CAN IT CLEAR 4 LINES? — T jeli hampir menyumbat sumur, I masuk PELAN, 4 baris meledak (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
+   "kategori": "Satisfying",
+   "deskripsi": "Jelly Tetris: one soft T piece almost blocked the well... then the I piece slid in SLOW. 4 lines at once (3D simulation) Did you think the T piece would block the well?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r08-jeli-tetris.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r08-jeli-tetris.jpg",
+   "detik": 20,
+   "mb": 4.6,
+   "sha1": "c5f056728787ef3b29e6520fa122bd49bd92fa16",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (12-12): ritme reel kaca (tenang → satu ledakan di 71 %, tanpa musik). L, O, T ungu melorot hampir menyumbat sumur (BLOCKED?!), I cyan turun pelan, 4 baris meledak jadi potongan jeli. Usul unggah Minggu 13-12 07.30 WIB dari HP, label Konten AI, tanpa komentar sematan.",
+   "ditambah": "2026-12-12"
+  },
+  {
    "id": "r07-oobleck",
    "judul": "OOBLECK vs 10,000 KG WEIGHT — tidak tembus... sampai ditarik CEPAT (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
    "kategori": "Satisfying",
@@ -2469,5 +2483,5 @@
    "ditambah": "2026-12-10"
   }
  ],
- "diperbarui": "2026-12-11T10:22:15+07:00"
+ "diperbarui": "2026-12-12T04:04:36+07:00"
 }
