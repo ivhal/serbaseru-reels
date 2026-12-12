@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r10-lava-es",
+   "judul": "LAVA vs GIANT ICE CUBE: WHO WINS? — 1, 10, 100 KG lava gagal melelehkan kubus es, lalu SATU TETES lava meledakkannya (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
+   "kategori": "Satisfying",
+   "deskripsi": "1 kg, 10 kg, 100 kg of lava... the ice cube survived them all. Then came ONE drop. (3D simulation) Which pour did you think would melt through first?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r10-lava-es.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r10-lava-es.jpg",
+   "detik": 20,
+   "mb": 7.2,
+   "sha1": "7afd5656fdfe8142ec31c353a06ca72d5007352a",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (13-12): ritme reel kaca (tenang → satu ledakan di 76 %, tanpa musik, kontras 15,7 = terkuat setelah R08). Lava 1 KG, 10 KG, 100 KG gagal; 1 tetes jatuh ke kolam air di puncak es → ledakan uap (1 DROP WINS!). Usul unggah Senin 14-12 07.30 WIB dari HP (sesudah R09 Minggu), label Konten AI, tanpa komentar sematan.",
+   "ditambah": "2026-12-13"
+  },
+  {
    "id": "r09-penghancur-tungsten",
    "judul": "SHREDDER vs TUNGSTEN CUBE: WHO WINS? — bebek, kayu, baja hampir macet, lalu kubus tungsten kecil MEMATAHKAN gigi mesin (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
    "kategori": "Satisfying",
@@ -2539,5 +2553,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-12T13:34:50+07:00"
+ "diperbarui": "2026-12-13T03:23:54+07:00"
 }
