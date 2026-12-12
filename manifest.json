@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r09-penghancur-tungsten",
+   "judul": "SHREDDER vs TUNGSTEN CUBE: WHO WINS? — bebek, kayu, baja hampir macet, lalu kubus tungsten kecil MEMATAHKAN gigi mesin (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
+   "kategori": "Satisfying",
+   "deskripsi": "Rubber duck, wood, steel... the shredder ate them all. Then we gave it one small tungsten cube. (3D simulation) What should we feed the shredder next?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r09-penghancur-tungsten.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r09-penghancur-tungsten.jpg",
+   "detik": 20,
+   "mb": 8.7,
+   "sha1": "c26938a79c089815c6f6599d26f098200efe776f",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (12-12): ritme reel kaca seperti R07 (tenang → satu ledakan di 76 %, tanpa musik). Bebek tercabik, kayu pecah, baja hampir macet (STUCK?!), kubus tungsten mematahkan gigi mesin (TUNGSTEN WINS!). Usul unggah Minggu 13-12 07.30 WIB dari HP, label Konten AI, tanpa komentar sematan.",
+   "ditambah": "2026-12-12"
+  },
+  {
    "id": "r08-jeli-tetris",
    "judul": "JELLY TETRIS: CAN IT CLEAR 4 LINES? — T jeli hampir menyumbat sumur, I masuk PELAN, 4 baris meledak (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
    "kategori": "Satisfying",
@@ -2511,5 +2525,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-12T07:30:51+07:00"
+ "diperbarui": "2026-12-12T13:32:57+07:00"
 }
