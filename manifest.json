@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r11-semangka-karet",
+   "judul": "WATERMELON vs RUBBER BANDS: HOW MANY? — 100, 200, 300, 400 karet: semangka terjepit jadi jam pasir dan retak tapi bertahan, lalu +12 karet terakhir: POP! 412 BANDS (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
+   "kategori": "Satisfying",
+   "deskripsi": "100, 200, 300, even 400 rubber bands... the watermelon cracked but held. Then came 12 more. (3D simulation) How many bands did you guess it would take?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r11-semangka-karet.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r11-semangka-karet.jpg",
+   "detik": 20,
+   "mb": 4.8,
+   "sha1": "f8c2d558bc12f4713337a5ab1c0674980746b429",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (13-12): ritme reel kaca (tenang → satu ledakan di 76 %, tanpa musik, kontras 8,8). Penghitung karet mengundang tebakan angka di komentar. Usul unggah Selasa 15-12 07.30 WIB dari HP (sesudah R10 Senin), label Konten AI, tanpa komentar sematan.",
+   "ditambah": "2026-12-13"
+  },
+  {
    "id": "r10-lava-es",
    "judul": "LAVA vs GIANT ICE CUBE: WHO WINS? — 1, 10, 100 KG lava gagal melelehkan kubus es, lalu SATU TETES lava meledakkannya (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
    "kategori": "Satisfying",
@@ -2553,5 +2567,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-13T03:23:54+07:00"
+ "diperbarui": "2026-12-13T14:24:45+07:00"
 }
