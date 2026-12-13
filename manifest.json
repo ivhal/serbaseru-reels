@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r12-golf-kaca",
+   "judul": "400 MPH GOLF BALL vs GLASS PANES — 100 MPH pecah 1 kaca, 200 MPH pecah 2 lagi, 300 MPH TERTAHAN di kaca retak, lalu meriam besar 400 MPH: ALL 10 PANES (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
+   "kategori": "Satisfying",
+   "deskripsi": "100 MPH broke one pane. 200 broke two more. 300 got stuck in the glass... so we brought the 400 MPH cannon. (3D simulation) How many panes did you think the 400 mph ball would break?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r12-golf-kaca.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r12-golf-kaca.jpg",
+   "detik": 20,
+   "mb": 3.0,
+   "sha1": "f1eb280211571a1b7986e59c4c495370b92f0bc9",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (13-12): ritme reel kaca (tenang → satu ledakan di 76 %, tanpa musik, kontras 10,5). Usul unggah Rabu 16-12 03.00 WIB (jadwal dari aplikasi FB; jam 03.00 memberi penonton AS tertinggi), sesudah R10 Senin & R11 Selasa. Label Konten AI, tanpa komentar sematan.",
+   "ditambah": "2026-12-13"
+  },
+  {
    "id": "r11-semangka-karet",
    "judul": "WATERMELON vs RUBBER BANDS: HOW MANY? — 100, 200, 300, 400 karet: semangka terjepit jadi jam pasir dan retak tapi bertahan, lalu +12 karet terakhir: POP! 412 BANDS (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
    "kategori": "Satisfying",
@@ -2567,5 +2581,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-13T14:24:45+07:00"
+ "diperbarui": "2026-12-13T22:45:18+07:00"
 }
