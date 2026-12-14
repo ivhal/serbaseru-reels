@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "av04-kucing-bantal",
+   "judul": "VIDEO AI #4 — Dua anak kucing berebut bantal & berbicara: \"That's my spot.\" … \"…you're still on my tail.\" 😤❤️ (22 dtk)",
+   "kategori": "Video AI (uji LN)",
+   "deskripsi": "She stole his spot… then she stole his heart 😤❤️\nWho's the Bobo in your house? 🐾\n\n#kittens #catsoffacebook #funnycats #catcouple #cute",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/av04-kucing-bantal.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/av04-kucing-bantal.jpg",
+   "detik": 22,
+   "mb": 26.9,
+   "sha1": "8d0bd5c529e21d0f2b63422adb21e64f7bb30945",
+   "versi": 1,
+   "catatan": "LULUS GERBANG AI 10/10 (14-12). Unggah dari HP ±03.00 WIB, WAJIB label Konten AI, tanpa komentar sematan. Menggantikan av03.",
+   "ditambah": "2026-12-14"
+  },
+  {
    "id": "av03-kucing-bantal",
    "judul": "VIDEO AI #3 — Dua anak kucing berebut bantal, berbicara seperti pasangan: \"Move. That's my spot.\" … \"…you're still on my tail.\" 😤🐾 (24 dtk)",
    "kategori": "Video AI (uji LN)",
@@ -2609,5 +2623,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-14T14:56:18+07:00"
+ "diperbarui": "2026-12-14T18:04:59+07:00"
 }
