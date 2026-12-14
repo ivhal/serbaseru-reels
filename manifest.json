@@ -4,16 +4,16 @@
  "video": [
   {
    "id": "r12-golf-kaca",
-   "judul": "400 MPH GOLF BALL vs GLASS PANES — 100 MPH pecah 1 kaca, 200 MPH pecah 2 lagi, 300 MPH TERTAHAN di kaca retak, lalu meriam besar 400 MPH: ALL 10 PANES (simulasi 3D studio SERBA SERU, TANPA KATA, 19,5 dtk)",
+   "judul": "400 MPH GOLF BALL vs GLASS PANES — kaca BARU tiap tembakan: 100 MPH pecah 1, 200 MPH pecah 3, 300 MPH pecah 6 lalu TERTAHAN, meriam besar 400 MPH: ALL 10 PANES (simulasi 3D tanpa kata, 19,5 dtk)",
    "kategori": "Satisfying",
-   "deskripsi": "100 MPH broke one pane. 200 broke two more. 300 got stuck in the glass... so we brought the 400 MPH cannon. (3D simulation) How many panes did you think the 400 mph ball would break?",
+   "deskripsi": "New glass for every shot. 100 MPH broke 1 pane. 200 MPH broke 3. 300 MPH got stuck at pane 7... so we brought the 400 MPH cannon. (3D simulation) How many panes did you think the 400 mph ball would break?",
    "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r12-golf-kaca.mp4",
    "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r12-golf-kaca.jpg",
    "detik": 20,
-   "mb": 3.0,
-   "sha1": "f1eb280211571a1b7986e59c4c495370b92f0bc9",
-   "versi": 1,
-   "catatan": "TAHAN — JANGAN UNGGAH dulu (14-12 04.30): sedang diperbaiki ke v2, kaca dipasang ulang dari awal tiap kecepatan (koreksi pemilik). Video v2 akan menggantikan yang ini.",
+   "mb": 4.1,
+   "sha1": "b39d080b380e71ddc9e7981253da4ead4e47f04a",
+   "versi": 2,
+   "catatan": "SIAP UNGGAH 10/10 v2 (14-12 07.40) — versi BARU menggantikan v1: menara kaca dipasang ulang dari awal tiap kecepatan, papan hasil 1 · 3 · 6 · 10. Usul unggah Rabu 16-12 03.00 WIB (jadwal di aplikasi FB), label Konten AI, tanpa komentar sematan.",
    "ditambah": "2026-12-13"
   },
   {
@@ -2581,5 +2581,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-14T04:22:25+07:00"
+ "diperbarui": "2026-12-14T07:34:07+07:00"
 }
