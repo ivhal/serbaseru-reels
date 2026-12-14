@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "av03-kucing-bantal",
+   "judul": "VIDEO AI #3 — Dua anak kucing berebut bantal, berbicara seperti pasangan: \"Move. That's my spot.\" … \"…you're still on my tail.\" 😤🐾 (24 dtk)",
+   "kategori": "Video AI (uji LN)",
+   "deskripsi": "She stole his spot… and his tail 😤🐾\nEvery couple has this fight. Who wins in your house? 👇\nTag the one who always steals your spot 😂\n\nAI-generated video 🎬\n#cat #kitten #catlovers #funnycats #cute",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/av03-kucing-bantal.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/av03-kucing-bantal.jpg",
+   "detik": 24,
+   "mb": 19.6,
+   "sha1": "1194e9cee3daa1ab3e273357b7a6ca4ebb1e5a75",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (14-12, menggantikan av02 yang ditahan). Usul unggah Kamis 17-12 03.00 WIB lewat jadwal aplikasi FB, WAJIB label Konten AI, tanpa komentar sematan. Patokan 48 jam: ≥10 rb tayangan + ada yang membagikan.",
+   "ditambah": "2026-12-14"
+  },
+  {
    "id": "av02-kucing-baker",
    "judul": "VIDEO AI #2 — Anak kucing bantu bikin kue, tepung meledak, kuenya paling jelek… tapi induknya memilih kue itu 🥹🍪 (24 dtk, uji niche AI hewan)",
    "kategori": "Video AI (uji LN)",
@@ -2595,5 +2609,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-14T13:30:44+07:00"
+ "diperbarui": "2026-12-14T14:50:25+07:00"
 }
