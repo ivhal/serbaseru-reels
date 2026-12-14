@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "av02-kucing-baker",
+   "judul": "VIDEO AI #2 — Anak kucing bantu bikin kue, tepung meledak, kuenya paling jelek… tapi induknya memilih kue itu 🥹🍪 (24 dtk, uji niche AI hewan)",
+   "kategori": "Video AI (uji LN)",
+   "deskripsi": "He tried so hard… so she kept the ugliest one 🥹🍪\nMy little helper turned the kitchen into a snowstorm, but his cookie was the one I wanted.\n\nWould you keep the ugly cookie too? 👇\nSend this to someone who always keeps your \"ugly\" gifts ❤️\n\nAI-generated video 🎬\n#cat #kitten #catlovers #baking #wholesome",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/av02-kucing-baker.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/av02-kucing-baker.jpg",
+   "detik": 24,
+   "mb": 16.7,
+   "sha1": "1c89290b800b9bd5d1888f51baadbb3161f01c3a",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH (14-12): uji niche AI hewan. Usul unggah Kamis 17-12 03.00 WIB lewat jadwal aplikasi FB (sesudah R12 Rabu), WAJIB label Konten AI, tanpa komentar sematan. Patokan: ≥10 rb tayangan + ada yang membagikan dalam 48 jam.",
+   "ditambah": "2026-12-14"
+  },
+  {
    "id": "r12-golf-kaca",
    "judul": "400 MPH GOLF BALL vs GLASS PANES — kaca BARU tiap tembakan: 100 MPH pecah 1, 200 MPH pecah 3, 300 MPH pecah 6 lalu TERTAHAN, meriam besar 400 MPH: ALL 10 PANES (simulasi 3D tanpa kata, 19,5 dtk)",
    "kategori": "Satisfying",
@@ -2581,5 +2595,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-14T07:34:07+07:00"
+ "diperbarui": "2026-12-14T13:21:27+07:00"
 }
