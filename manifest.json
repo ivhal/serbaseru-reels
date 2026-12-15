@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r13-vakum-bola",
+   "judul": "VACUUM vs 10,000 BALLS — mangkuk diisi ulang tiap daya: 10 W sedot 114, 100 W 518, 1,000 W 1,540, 10,000 W SEMUA 10,000, lalu REVERSE menyembur balik (simulasi 3D tanpa kata, 20,9 dtk, rumus Blendy)",
+   "kategori": "Satisfying",
+   "deskripsi": "Fresh ball pit for every power. 10 W sucked 114 balls. 100 W got 518. 1,000 W only 1,540... so we cranked it to 10,000 W. (3D simulation) Which power did you think would clear the whole pit?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r13-vakum-bola.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r13-vakum-bola.jpg",
+   "detik": 21,
+   "mb": 60.5,
+   "sha1": "9d61a9e1b1ac888ad04f608eca4929003df9e39a",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (15-12 19.40) — R13 pertama dengan rumus Blendy (gerak terus, tangga 4 daya). Usul unggah Kamis 17-12 03.00 WIB sesudah R12 (jadwal di aplikasi FB), label Konten AI, tanpa komentar sematan.",
+   "ditambah": "2026-12-15"
+  },
+  {
    "id": "av04-kucing-bantal",
    "judul": "VIDEO AI #4 — Dua anak kucing berebut bantal & berbicara: \"That's my spot.\" … \"…you're still on my tail.\" 😤❤️ (24 dtk)",
    "kategori": "Video AI (uji LN)",
@@ -2623,5 +2637,5 @@
    "ditambah": "2026-12-12"
   }
  ],
- "diperbarui": "2026-12-14T23:16:33+07:00"
+ "diperbarui": "2026-12-15T19:28:06+07:00"
 }
