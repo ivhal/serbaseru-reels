@@ -3,6 +3,20 @@
  "fb_app_id": "",
  "video": [
   {
+   "id": "r14-magnet-baja",
+   "judul": "MAGNET vs 10,000 STEEL BALLS — kotak bola baja diisi ulang tiap magnet: 1 magnet angkat 298, 10 magnet 1,495, 100 magnet 4,996, 1,000 magnet SEMUA 10,000, lalu OFF! semua jatuh lagi (simulasi 3D tanpa kata, 19,9 dtk, rumus Blendy)",
+   "kategori": "Satisfying",
+   "deskripsi": "New box of steel balls for every magnet. 1 magnet lifted 298. 10 magnets got 1,495. 100 magnets 4,996... so we brought 1,000 magnets. (3D simulation) Which magnet did you think would lift every single ball?",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/r14-magnet-baja.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/r14-magnet-baja.jpg",
+   "detik": 20,
+   "mb": 29.3,
+   "sha1": "ca7d381c924acba4c601f5187a5355ec477957d7",
+   "versi": 1,
+   "catatan": "SIAP UNGGAH 10/10 (17-12 02.25) — R14, rumus Blendy (gerak terus, tangga 4 magnet). Usul unggah sesudah R11/R12/R13 pukul 03.00 WIB (jadwal di aplikasi FB), label Konten AI, tanpa komentar sematan.",
+   "ditambah": "2026-12-17"
+  },
+  {
    "id": "r13-vakum-bola",
    "judul": "VACUUM vs 10,000 BALLS — mangkuk diisi ulang tiap daya: 10 W sedot 114, 100 W 518, 1,000 W 1,540, 10,000 W SEMUA 10,000, lalu REVERSE menyembur balik (simulasi 3D tanpa kata, 20,9 dtk, rumus Blendy)",
    "kategori": "Satisfying",
@@ -2707,5 +2721,5 @@
    "ditambah": "2026-12-15"
   }
  ],
- "diperbarui": "2026-12-15T23:35:57+07:00"
+ "diperbarui": "2026-12-17T02:25:26+07:00"
 }
