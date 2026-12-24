@@ -73,6 +73,20 @@
    "ditambah": "2026-12-25"
   },
   {
+   "id": "sb-v04-guru-vs-murid",
+   "judul": "Simulasi 100 Hari: 100 Guru vs 100 Murid Terdampar, Siapa Nyerah Duluan?",
+   "kategori": "Siapa Bertahan",
+   "deskripsi": "Seratus guru. Seratus murid. Satu pulau kosong, dibagi dua. Bekalnya sama: makanan untuk dua puluh hari. Di tengah pulau ada satu bel sekolah, dan kubu yang membunyikannya duluan, kalah.\n\nHari keempat puluh, seratus guru antre minta makan ke murid. Dan di malam terakhir, ada yang sengaja memukul bel.\n\nTulis tebakanmu: guru atau murid? Tulis juga satu guru yang paling kamu ingat.\n\nIni simulasi. Pulau, tokoh, buah merah, dan hasil akhirnya adalah karangan, dan tidak dimaksudkan merendahkan guru atau murid. Jangan makan tanaman liar yang tidak kamu kenal. Bagian ulangan, jam tidur remaja, dan belajar untuk mengajar diambil dari penelitian berikut.\n\nSumber:\n• Dites lawan membaca ulang (5 menit: 75% lawan 81%; seminggu: 61% lawan 40%): Roediger & Karpicke (2006), Psychological Science. https://source.washu.edu/2006/03/repeated-testtaking-better-for-retention-than-repeated-studying-research-shows/\n• Jam masuk sekolah di Seattle mundur dari 07.50 ke 08.45, tidur bertambah 34 menit (median): Dunster dkk. (2018), Science Advances. https://www.washington.edu/news/2018/12/12/high-school-start-times-study/\n• Mengira akan mengajar membuat ingatan lebih lengkap: Nestojko dkk. (2014), Memory & Cognition 42(7):1038-1048. https://source.washu.edu/2014/07/expecting-to-teach-enhances-learning-recall/\n\nAnimasi dibuat sendiri dengan kode. Gambar thumbnail dibuat dengan bantuan AI. Narasi memakai suara AI. Musik orisinal dengan sampel VSCO 2 Community Edition dan VCSL (CC0). Huruf: Baloo 2 dan Fredoka (OFL).\n\nGuru atau murid? Jawab satu kata di komentar 👇\n\n#Simulasi #GuruVsMurid #SiapaBertahan #serbaseru",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/sb-v04-guru-vs-murid.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/sb-v04-guru-vs-murid.jpg",
+   "detik": 574,
+   "mb": 338.8,
+   "sha1": "a874786bea5a2f8af0c7b8c840e8f6dbbd3c248f",
+   "versi": 1,
+   "catatan": "Kanal YouTube Siapa Bertahan? Tayang di YouTube Kamis 31-12 17.00 WIB: posting di FB SESUDAH jam itu. Film panjang MENDATAR 16:9, ±10 menit: unggah sebagai video biasa, bukan Reel pendek. Lulus gerbang YouTube 10/10; BELUM dinilai gerbang Reels FB. Beri label Konten AI (suara AI), tanpa komentar sematan.",
+   "ditambah": "2026-12-25"
+  },
+  {
    "id": "r14-magnet-baja",
    "judul": "MAGNET vs 10,000 STEEL BALLS — kotak bola baja diisi ulang tiap magnet: 1 magnet angkat 298, 10 magnet 1,495, 100 magnet 4,996, 1,000 magnet SEMUA 10,000, lalu OFF! semua jatuh lagi (simulasi 3D tanpa kata, 19,9 dtk, rumus Blendy)",
    "kategori": "Satisfying",
@@ -3071,5 +3085,5 @@
    "ditambah": "2026-12-24"
   }
  ],
- "diperbarui": "2026-12-25T04:35:23+07:00"
+ "diperbarui": "2026-12-25T04:36:43+07:00"
 }
