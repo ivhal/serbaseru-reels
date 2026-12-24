@@ -115,6 +115,20 @@
    "ditambah": "2026-12-25"
   },
   {
+   "id": "sb-v01-tukang-vs-kantoran",
+   "judul": "100 Tukang vs 100 Orang Kantoran Terdampar di Pulau: Siapa Bertahan 1 Tahun?",
+   "kategori": "Siapa Bertahan",
+   "deskripsi": "Seratus tukang dan seratus orang kantoran terdampar di satu pulau. Bekalnya sama: 600 kilo beras, bibit, sepuluh parang, dua panci. Tidak ada sinyal, tidak ada warung. Setelah satu tahun, kubu mana yang orangnya paling banyak tersisa?\n\nMalam pertama, tukang sudah tidur di bawah atap dan orang kantoran masih rapat. Tapi dua belas hari kemudian, keadaannya berubah.\n\nTulis tebakanmu: Tukang atau Kantoran? Dan kalau kamu cuma boleh membawa satu orang, pilih Mang Udin atau Bu Rani?\n\nIni simulasi. Cerita, tokoh, dan jumlah orang yang menyerah adalah karangan, dan tidak dimaksudkan merendahkan pekerjaan apa pun. Angka air, jarak WC, dan panen kangkung diambil dari sumber berikut.\n\nSumber:\n• 15 liter air per orang per hari: Standar Sphere, pasokan air. https://spherestandards.org/handbook\n• WC minimal 30 meter dari sumber air: Global WASH Cluster, Sanitation Quality Standards for Emergencies (2021). https://wash.ifrc.org/wp-content/uploads/2025/06/FSM-TWiG-Sanitation-Quality-Standards-for-Emergencies_JULY2021.pdf\n• Jarak bergantung kondisi tanah: DEW Point, National regulations on the safe distance between latrines and waterpoints (2009), gov.uk\n• Kangkung dari biji panen 25–30 hari: BPTP Papua, Budidaya Kangkung, repository.pertanian.go.id\n\nAnimasi dibuat sendiri dengan kode. Gambar thumbnail dibuat dengan bantuan AI. Narasi memakai suara AI. Musik orisinal dengan sampel VSCO 2 Community Edition dan VCSL (CC0). Huruf: Baloo 2 dan Fredoka (OFL).\n\nTukang atau kantoran? Jawab satu kata di komentar 👇\n\n#Simulasi #BertahanHidup #SiapaBertahan #serbaseru",
+   "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/sb-v01-tukang-vs-kantoran.mp4",
+   "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/sb-v01-tukang-vs-kantoran.jpg",
+   "detik": 603,
+   "mb": 366.3,
+   "sha1": "0831f07be58be1bb09e0da5fe6f65a1499c00e68",
+   "versi": 1,
+   "catatan": "Kanal YouTube Siapa Bertahan? Tayang di YouTube Kamis 24-12 17.00 (sudah tayang) WIB: posting di FB SESUDAH jam itu. Film panjang MENDATAR 16:9, ±10 menit: unggah sebagai video biasa, bukan Reel pendek. Lulus gerbang YouTube 10/10; BELUM dinilai gerbang Reels FB. Beri label Konten AI (suara AI), tanpa komentar sematan.",
+   "ditambah": "2026-12-25"
+  },
+  {
    "id": "r14-magnet-baja",
    "judul": "MAGNET vs 10,000 STEEL BALLS — kotak bola baja diisi ulang tiap magnet: 1 magnet angkat 298, 10 magnet 1,495, 100 magnet 4,996, 1,000 magnet SEMUA 10,000, lalu OFF! semua jatuh lagi (simulasi 3D tanpa kata, 19,9 dtk, rumus Blendy)",
    "kategori": "Satisfying",
@@ -3113,5 +3127,5 @@
    "ditambah": "2026-12-24"
   }
  ],
- "diperbarui": "2026-12-25T04:40:00+07:00"
+ "diperbarui": "2026-12-25T04:42:03+07:00"
 }
