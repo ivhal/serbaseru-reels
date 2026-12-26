@@ -3358,10 +3358,10 @@
    "video": "https://github.com/ivhal/serbaseru-reels/releases/download/stok/kk63-kubur.mp4",
    "sampul": "https://ivhal.github.io/serbaseru-reels/sampul/kk63-kubur.jpg",
    "detik": 176,
-   "mb": 723.6,
-   "sha1": "1b0f8c5ff22664ec647652aa2f875f75cd631324",
-   "versi": 2,
-   "catatan": "TAHAN: jangan unggah ke FB sebelum 30-12-2026 06.00 WIB (tayang YouTube dulu). BARU 24-12 · DIPERBARUI 25-12 (v2: suara narator tempo asli, tanpa desis \"zezet\") · Kampung Kebaikan EP63 apa adanya. Sesudahnya unggah dari HP sebagai REELS, label AI, sampul app, langsung masukkan ke serial Kisah Kebaikan.",
+   "mb": 722.9,
+   "sha1": "928e1de81e566f9b13ebb9d43cc8cc8301b1473c",
+   "versi": 3,
+   "catatan": "TAHAN: jangan unggah ke FB sebelum 30-12-2026 06.00 WIB (tayang YouTube dulu). BARU 24-12 · DIPERBARUI 25-12 (v2: suara narator tempo asli, tanpa desis \"zezet\") · Kampung Kebaikan EP63 apa adanya. Sesudahnya unggah dari HP sebagai REELS, label AI, sampul app, langsung masukkan ke serial Kisah Kebaikan. · 26-12 diganti versi pembuka terang (frame 0 lebih cerah).",
    "ditambah": "2026-12-24"
   },
   {
@@ -3407,5 +3407,5 @@
    "ditambah": "2026-12-26"
   }
  ],
- "diperbarui": "2026-12-26T09:05:29+07:00"
+ "diperbarui": "2026-12-26T09:08:23+07:00"
 }
